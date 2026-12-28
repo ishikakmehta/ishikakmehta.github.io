@@ -1,2 +1,1 @@
-# ishikamehta.github.io
-Website
+# Ishika Mehta — Project Portfolio
