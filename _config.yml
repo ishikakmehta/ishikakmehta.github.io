@@ -1,0 +1,41 @@
+defaults:
+  - scope:
+      path: "about/index.html"
+      type: "pages"
+    values:
+      permalink: /about
+  - scope:
+      path: "resume/index.html"
+      type: "pages"
+    values:
+      permalink: /resume
+  - scope:
+      path: "advanced-drainage-systems/index.html"
+      type: "pages"
+    values:
+      permalink: /advanced-drainage-systems
+  - scope:
+      path: "the-o-on-lane/index.html"
+      type: "pages"
+    values:
+      permalink: /the-o-on-lane
+  - scope:
+      path: "bip-datwave/index.html"
+      type: "pages"
+    values:
+      permalink: /bip-datwave
+  - scope:
+      path: "hollister/index.html"
+      type: "pages"
+    values:
+      permalink: /hollister
+  - scope:
+      path: "osu-consulting/index.html"
+      type: "pages"
+    values:
+      permalink: /osu-consulting
+  - scope:
+      path: "arcos-dorados-rappi/index.html"
+      type: "pages"
+    values:
+      permalink: /arcos-dorados-rappi

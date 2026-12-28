@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Advanced Drainage Systems · Demand Forecasting | Ishika Mehta</title>
+    <meta
+      name="description"
+      content="How our team used seasonality, regional sales patterns and regression to recommend changes to agricultural demand planning at ADS."
+    >
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <script defer src="/assets/js/zoom.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <a href="/" class="logo" aria-label="Ishika Mehta home">I<span aria-hidden="true">M</span></a>
+      <nav aria-label="Primary navigation">
+        <a class="on" href="/#projects">Projects</a>
+        <a href="/about">About</a>
+        <a href="/resume">Résumé</a>
+      </nav>
+    </header>
+    <main id="main">
+      <article class="ads">
+        <section class="hero project">
+          <div>
+            <small class="lead">SUPPLY CHAIN · FORECASTING · DATA ANALYTICS · 2026</small>
+            <h1>Advanced Drainage Systems</h1>
+            <em>Improving Agricultural Demand Forecasting Through Seasonality &amp; External Signals.</em>
+          </div>
+          <img
+            class="photo p0"
+            alt="Advanced Drainage Systems building"
+            src="/assets/images/photos/ads-building.webp"
+          >
+        </section>
+        <section class="ads-section">
+          <h2>Overview</h2>
+          <p>Through an industry partnership with Advanced Drainage Systems (ADS), we explored how to improve demand forecasting for its U.S. Agriculture business. We segmented historical demand by region, identified seasonal patterns and tested how external factors could inform planning decisions.</p>
+          <dl class="facts">
+            <div>
+              <dt>Project Type</dt>
+              <dd>Industry Partnership</dd>
+            </div>
+            <div>
+              <dt>Year</dt>
+              <dd>2026</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>Excel, Pivot Tables, Regression</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Demand Planning &amp; Forecasting</dd>
+            </div>
+          </dl>
+        </section>
+        <section class="split">
+          <div>
+            <h2>The challenge</h2>
+            <em>Where does a more detailed forecast pay off?</em>
+            <p>When demand spikes, planners have to decide whether to adjust production or wait for orders to settle. Reacting too quickly can leave excess inventory. Missing a seasonal increase can leave customers waiting.</p>
+            <p>ADS also wanted to reduce manual review. We needed to identify which regions warranted closer attention and which low-volume products could be managed as orders arrived.</p>
+          </div>
+          <div>
+            <h2>Our approach</h2>
+            <em>Separate recurring patterns from short-term changes.</em>
+            <p>We used Excel pivot tables to compare historical sales, shipments and forecast errors by month, product and region. We used exponential smoothing to examine the underlying demand level, trend and seasonality.</p>
+            <p>We then ran separate multifactor regressions for the three leading regions using temperature, rainfall and a tariff index. We reviewed weather outlooks and agricultural reports to put the statistical relationships in context.</p>
+          </div>
+        </section>
+        <section class="ads-section">
+          <h2>Our analysis</h2>
+          <div class="findings">
+            <div>
+              <strong>84.76%</strong>
+              <p>of U.S. Agriculture sales came from three regions combined.</p>
+            </div>
+            <div>
+              <small>Regional regression models · Approximate R²</small>
+              <dl class="regions">
+                <div>
+                  <dt>AG Region</dt>
+                  <dd>57%</dd>
+                </div>
+                <div>
+                  <dt>East Central</dt>
+                  <dd>50%</dd>
+                </div>
+                <div>
+                  <dt>Ohio</dt>
+                  <dd>43%</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <p>The concentration of sales made these three regions the strongest candidates for closer review. The R² values show how much of the historical variation in sales each model explained. They don’t measure forecast accuracy. Because the fit varied by region, we recommended checking external signals against local demand patterns before changing a forecast.</p>
+          <figure>
+            <button
+              class="zoom"
+              aria-label="Enlarge image: Three regions accounted for 84.76% of sales. Regional regression R² values ranged from about 43% to 57% (slide excerpt)."
+              aria-haspopup="dialog"
+            ><img
+                width="1600"
+                height="350"
+                loading="lazy"
+                src="/assets/images/projects/ads-01-summary.png"
+                alt="Three regions accounted for 84.76% of sales. Regional regression R² values ranged from about 43% to 57% (slide excerpt)."
+              ></button>
+            <figcaption>Three regions accounted for 84.76% of sales. Regional regression R² values ranged from about 43% to 57% (slide excerpt).</figcaption>
+          </figure>
+        </section>
+        <section class="ads-section">
+          <h2>Recommendations</h2>
+          <ol class="proposals">
+            <li>
+              <h3>Seasonal Forecast Adjustment</h3>
+              <p>Our historical analysis showed peak demand from July through November. We proposed raising forecasts during those months and using past forecast errors to determine the size of each adjustment.</p>
+            </li>
+            <li>
+              <h3>Midwest Priority Strategy</h3>
+              <p>Give the Midwest its own forecasting rules and update forecasts monthly. High sales volumes mean even a small forecasting error here can affect a large number of units.</p>
+            </li>
+            <li>
+              <h3>No-Forecast Strategy for Low-Volume Products</h3>
+              <p>Identify products with irregular orders and frequent months of zero demand. Where feasible, plan production when an order arrives so analysts spend less time revising forecasts for sporadic sales.</p>
+            </li>
+            <li>
+              <h3>External Signal Integration</h3>
+              <p>Use weather forecasts, USDA crop reports and commodity prices to check seasonal assumptions. When conditions diverge from historical patterns, planners can investigate before adjusting demand estimates.</p>
+            </li>
+          </ol>
+          <div class="visuals">
+            <figure>
+              <button
+                class="zoom"
+                aria-label="Enlarge image: Historical sales across all regions informed the proposed July–November seasonal adjustment."
+                aria-haspopup="dialog"
+              ><img
+                  width="1600"
+                  height="901"
+                  loading="lazy"
+                  src="/assets/images/projects/ads-02.png"
+                  alt="Historical sales across all regions informed the proposed July–November seasonal adjustment."
+                ></button>
+              <figcaption>Historical sales across all regions informed the proposed July–November seasonal adjustment.</figcaption>
+            </figure>
+            <figure>
+              <button
+                class="zoom"
+                aria-label="Enlarge image: Proposed Midwest review schedule, low-volume product rules and external data sources."
+                aria-haspopup="dialog"
+              ><img
+                  width="1600"
+                  height="901"
+                  loading="lazy"
+                  src="/assets/images/projects/ads-03.png"
+                  alt="Proposed Midwest review schedule, low-volume product rules and external data sources."
+                ></button>
+              <figcaption>Proposed Midwest review schedule, low-volume product rules and external data sources.</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="split">
+          <div>
+            <h2>Implementation plan</h2>
+            <em>Estimated investment of up to $40,000</em>
+            <p>We proposed building the seasonal model from historical sales and forecast errors, then grouping products and regions by demand patterns. That segmentation would determine which forecasts receive monthly updates and which products qualify for order-based planning.</p>
+            <p>Integration would bring external data into the forecasting process so planners could compare new signals with the seasonal baseline during each update. Our estimate covered model development, segmentation, updates and integration.</p>
+          </div>
+          <figure>
+            <button
+              class="zoom"
+              aria-label="Enlarge image: Estimated costs for model development, integration, segmentation and forecast updates."
+              aria-haspopup="dialog"
+            ><img
+                width="1600"
+                height="901"
+                loading="lazy"
+                src="/assets/images/projects/ads-04.png"
+                alt="Estimated costs for model development, integration, segmentation and forecast updates."
+              ></button>
+            <figcaption>Estimated costs for model development, integration, segmentation and forecast updates.</figcaption>
+          </figure>
+        </section>
+        <section class="ads-section impact">
+          <h2>Projected impact</h2>
+          <div class="benefits">
+            <div>
+              <strong>2–5%</strong>
+              <p>Potential improvement in forecast accuracy</p>
+            </div>
+            <div>
+              <strong>≈30%</strong>
+              <p>Potential reduction in manual forecast review for low-volume products</p>
+            </div>
+          </div>
+          <p>We projected these benefits from the proposed changes. We could not verify implementation or measure results at ADS.</p>
+        </section>
+        <section class="row">
+          <h2>Key takeaways</h2>
+          <p>We learned to target forecasting effort where it could make the biggest difference to inventory and production decisions. Sales concentration helped us prioritize regions, while differences in model fit showed where planners needed to apply business judgment. For products with long stretches of zero demand, simplifying the planning process could free up time for higher-volume decisions.</p>
+        </section>
+        <nav class="ads-links" aria-label="Project navigation">
+          <a href="/#projects">Back to Projects</a>
+          <a class="next" href="/the-o-on-lane"><small>Next Project</small><em>The O on Lane</em></a>
+        </nav>
+      </article>
+    </main>
+    <footer>
+      <a href="/">Ishika Mehta</a>
+      <a href="mailto:mehtaishika820@gmail.com">mehtaishika820@gmail.com</a>
+      <a href="https://www.linkedin.com/in/ishika--mehta" target="_blank" rel="noopener">LinkedIn</a>
+    </footer>
+    <dialog aria-label="Enlarged project visual">
+      <div class="viewer-tools">
+        <button type="button" data-scale="-1" aria-label="Zoom out">−</button>
+        <button type="button" data-fit>Fit</button>
+        <button type="button" data-scale="1" aria-label="Zoom in">+</button>
+        <button type="button" data-close autofocus>Close</button>
+      </div>
+      <div class="viewport" tabindex="0" aria-label="Scrollable image">
+        <img alt="">
+      </div>
+    </dialog>
+  </body>
+</html>
